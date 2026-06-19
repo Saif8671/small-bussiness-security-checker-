@@ -1,96 +1,270 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/lucide-react/lucide/main/icons/shield-check.svg" width="80" height="80" alt="RAVEN Logo" />
-  <h1>RAVEN PLATFORM</h1>
-  <p><strong>The Intelligent Cybersecurity Shield for Small Businesses (SMBs)</strong></p>
 
-  [![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-success?style=for-the-badge&logo=vercel)](http://small-bussiness-security-checker.vercel.app/)
-  [![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)](https://react.dev/)
-  [![Node.js](https://img.shields.io/badge/Node.js-LTS-green?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
-  [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:7F1D1D,100:DC2626&height=260&section=header&text=RAVEN%20PLATFORM&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Enterprise-Grade%20Cybersecurity%20for%20Small%20Businesses&descAlignY=60&descSize=20" width="100%"/>
 
-  [**Live Demo »**](http://small-bussiness-security-checker.vercel.app/)
+<br>
+
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-success?style=for-the-badge\&logo=vercel)](http://small-bussiness-security-checker.vercel.app/)
+[![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge\&logo=react)](https://react.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-LTS-green?style=for-the-badge\&logo=nodedotjs)](https://nodejs.org/)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+
 </div>
 
 ---
 
-## 🦅 Overview
+# 📖 Overview
 
-**RAVEN** (Resilient Automated Vulnerability & Engineering Network) is a comprehensive cybersecurity platform designed specifically to bridge the security gap for small businesses. It combines automated scanning, real-time threat detection, and AI-driven incident response into a single, intuitive dashboard.
+**RAVEN** (Resilient Automated Vulnerability & Engineering Network) is an AI-powered cybersecurity platform designed to bring enterprise-grade security capabilities to Small and Medium Businesses (SMBs).
 
-In an era where SMBs are primary targets for cyberattacks, RAVEN provides the tools traditionally reserved for enterprise SOCs in a accessible, "glassmorphism" inspired interface.
+Modern cyberattacks target organizations of every size, yet most SMBs lack dedicated security teams, Security Operations Centers (SOCs), or advanced monitoring solutions.
 
-## ✨ Key Features
+RAVEN bridges this gap by combining:
 
-### 🛡️ Vulnerability Scanner
-Automated assessment of your digital footprint. Identifies misconfigurations, outdated services, and potential entry points before attackers do.
+* Automated Vulnerability Assessment
+* Threat Detection & Monitoring
+* Phishing Protection
+* Breach Intelligence
+* Security Awareness Training
+* AI-Powered Incident Response
 
-### 📧 Email Security & Phishing Defense
-Advanced analysis of email headers and content to detect sophisticated phishing attempts. Protects your team from business email compromise (BEC).
+All within a single intuitive security dashboard.
 
-### 🔍 Breach & Data Leak Detection
-Monitors the dark web and public data leaks for compromised company credentials and sensitive data exposure.
+---
 
-### 🎣 Phishing Simulation
-Train your workforce with realistic, safe phishing simulations. Measure and improve your organization's human-firewall resilience.
+# 🎯 Mission
 
-### 🤖 AI Incident Response (Powered by GROQ)
-A 24/7 intelligent assistant that provides immediate remediation steps during a security event, acting as your virtual Chief Information Security Officer (vCISO).
+> Democratize cybersecurity by making enterprise-level protection accessible, affordable, and actionable for every business.
 
-## 🛠️ Tech Stack
+---
 
-### Frontend
-- **Framework:** React 19 + Vite
-- **Styling:** Tailwind CSS (Custom Glassmorphism UI)
-- **Animations:** Framer Motion
-- **Icons:** Lucide React
+# 📊 Why RAVEN?
 
-### Backend
-- **Runtime:** Node.js (ES Modules)
-- **Framework:** Express.js
-- **Security:** Helmet.js, CORS, Zxcvbn
-- **AI Integration:** Groq SDK
-- **Communication:** Nodemailer, Axios
+Small businesses face the same threats as large enterprises but often lack the resources to defend themselves effectively.
 
-## 🚀 Getting Started
+| Challenge                  | RAVEN Solution                                  |
+| -------------------------- | ----------------------------------------------- |
+| Limited Security Resources | AI-powered virtual security analyst             |
+| Phishing Attacks           | Advanced email threat detection                 |
+| Unknown Vulnerabilities    | Continuous vulnerability scanning               |
+| Data Exposure              | Breach monitoring and credential leak detection |
+| Incident Response Delays   | AI-generated remediation guidance               |
+| Security Awareness Gaps    | Realistic phishing simulations                  |
 
-### Prerequisites
-- Node.js (v18+)
-- npm or yarn
+---
 
-### Installation
+# ✨ Core Security Modules
 
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/Saif8671/RAVEN.git
-   cd RAVEN
-   ```
+| Module                    | Capability                                                            |
+| ------------------------- | --------------------------------------------------------------------- |
+| 🛡️ Vulnerability Scanner | Discover misconfigurations, exposed services, and security weaknesses |
+| 📧 Email Security Engine  | Detect phishing, spoofing, and malicious email campaigns              |
+| 🔍 Breach Intelligence    | Monitor compromised credentials and exposed business data             |
+| 🎣 Phishing Simulator     | Train employees through realistic attack simulations                  |
+| 🤖 AI Incident Response   | Receive instant remediation guidance during security events           |
+| 📊 Security Dashboard     | Centralized visibility into organizational risk posture               |
 
-2. **Backend Setup**
-   ```bash
-   cd backend
-   npm install
-   # Create a .env file based on .env.example
-   npm run start
-   ```
+---
 
-3. **Frontend Setup**
-   ```bash
-   cd ../raven-app-vite
-   npm install
-   npm run dev
-   ```
+# ⚙️ Technology Stack
 
-## 🗺️ Roadmap
-- [x] Core Security Modules
-- [x] AI Incident Response Integration
-- [x] Professional UI/UX (Glassmorphism)
-- [ ] Multi-tenant Organization Support
-- [ ] Integrated SIEM Dashboard
-- [ ] Automated Compliance Reporting (GDPR/SOC2)
+| Layer              | Technology              |
+| ------------------ | ----------------------- |
+| Frontend           | React 19 + Vite         |
+| UI Framework       | Tailwind CSS            |
+| Animations         | Framer Motion           |
+| Icons              | Lucide React            |
+| Backend            | Node.js + Express.js    |
+| AI Engine          | Groq LLM                |
+| Security Libraries | Helmet.js, CORS, Zxcvbn |
+| Email Services     | Nodemailer              |
+| API Integration    | Axios                   |
+| Deployment         | Vercel                  |
+
+---
+
+# 🏗️ System Architecture
+
+```text
+Users
+  │
+  ▼
+ React Dashboard
+  │
+  ▼
+ Express API
+  │
+ ├── Vulnerability Scanner
+ ├── Email Security Engine
+ ├── Breach Detection Service
+ ├── Phishing Simulator
+ └── AI Incident Response Assistant
+  │
+  ▼
+ Security Insights & Risk Dashboard
+```
+
+---
+
+# 🚀 Getting Started
+
+## Prerequisites
+
+* Node.js v18+
+* npm or yarn
+
+---
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/Saif8671/RAVEN.git
+cd RAVEN
+```
+
+---
+
+## 2️⃣ Backend Setup
+
+```bash
+cd backend
+
+npm install
+
+cp .env.example .env
+
+npm run start
+```
+
+---
+
+## 3️⃣ Frontend Setup
+
+```bash
+cd ../raven-app-vite
+
+npm install
+
+npm run dev
+```
+
+---
+
+## 4️⃣ Open Application
+
+```text
+http://localhost:5173
+```
+
+---
+
+# 🔐 Security Capabilities
+
+### Vulnerability Assessment
+
+* Security posture analysis
+* Misconfiguration detection
+* Risk scoring
+* Attack surface visibility
+
+### Email Protection
+
+* Header analysis
+* Phishing detection
+* Spoofing identification
+* Email reputation analysis
+
+### Breach Monitoring
+
+* Credential leak monitoring
+* Exposure notifications
+* Threat intelligence integration
+
+### AI Security Advisor
+
+* Incident triage assistance
+* Threat explanation
+* Recommended remediation
+* Security best-practice guidance
+
+---
+
+# 📈 Business Benefits
+
+| Benefit                 | Impact                               |
+| ----------------------- | ------------------------------------ |
+| Faster Threat Detection | Reduce response time to incidents    |
+| Lower Security Costs    | Eliminate need for large SOC teams   |
+| Improved Awareness      | Strengthen employee security culture |
+| Continuous Monitoring   | Identify risks before exploitation   |
+| Simplified Security     | Single dashboard for visibility      |
+
+---
+
+# 🛣️ Roadmap
+
+## Current
+
+* [x] Vulnerability Scanner
+* [x] Email Security Module
+* [x] Breach Monitoring
+* [x] AI Incident Response
+* [x] Modern Dashboard UI
+
+## Upcoming
+
+* [ ] Multi-Tenant Organizations
+* [ ] SIEM Dashboard
+* [ ] Security Compliance Reports
+* [ ] Threat Intelligence Integration
+* [ ] Automated Patch Recommendations
+* [ ] SOC2 / GDPR Readiness Reports
+* [ ] Real-Time Alerting Engine
+
+---
+
+# 📸 Screenshots
+
+### Dashboard Overview
+
+<img src="assets/dashboard.png" width="100%" />
+
+### Vulnerability Scanner
+
+<img src="assets/vulnerability-scanner.png" width="100%" />
+
+### Email Security Analysis
+
+<img src="assets/email-security.png" width="100%" />
+
+### AI Incident Response
+
+<img src="assets/ai-response.png" width="100%" />
+
+> Add screenshots or GIF demonstrations showcasing platform capabilities.
+
+---
+
+# 👨‍💻 Author
+
+<div align="center">
+
+### Saif Ur Rahman
+
+Cybersecurity • AI • Full Stack Development
+
+</div>
 
 ---
 
 <div align="center">
-  Built with ❤️ for a safer web by <strong>Saif8671</strong>
+
+## 🛡️ Enterprise Security. SMB Simplicity.
+
+Helping businesses stay secure in an increasingly hostile digital world.
+
+Built with ❤️ by Saif Ur Rahman
+
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:B91C1C,100:111111&height=120&section=footer"/>
