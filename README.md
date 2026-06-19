@@ -245,20 +245,6 @@ http://localhost:5173
 
 ---
 
-# 👨‍💻 Author
-
-<div align="center">
-
-### Saif Ur Rahman
-
-Cybersecurity • AI • Full Stack Development
-
-</div>
-
----
-
-<div align="center">
-
 ## 🛡️ Enterprise Security. SMB Simplicity.
 
 Helping businesses stay secure in an increasingly hostile digital world.
